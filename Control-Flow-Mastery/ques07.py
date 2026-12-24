@@ -1,5 +1,6 @@
 # Print Grades Based on Marks
 
+
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
