@@ -1,5 +1,6 @@
 # Factorial of a Number
 
+
 # Write your code here
 n = int(input())
 
