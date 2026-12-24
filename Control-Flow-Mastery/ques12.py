@@ -1,5 +1,6 @@
 # Vowel or Consonant Checker
 
+
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
