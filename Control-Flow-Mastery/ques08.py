@@ -1,5 +1,6 @@
 # Check Increasing, Decreasing, or Neither
 
+
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
