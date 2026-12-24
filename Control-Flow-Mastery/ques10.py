@@ -1,5 +1,6 @@
 # Check Divisibility by Both 3 and 5
 
+
 # Write your code here
 n = int(input())
 m = int(input())
