@@ -1,5 +1,6 @@
 # Sum of First N Natural Numbers
 
+
 # Write your code here
 n = int(input())
 
