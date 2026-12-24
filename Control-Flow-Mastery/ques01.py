@@ -1,5 +1,6 @@
 # Skipping Even Numbers
 
+
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
@@ -21,14 +22,11 @@ import sys
 data = sys.stdin.read().split()
 it = iter(data)
 
-
 def ni():
     return int(next(it))
 
-
 def ns():
     return next(it)
-
 
 maxNumber = ni()
 
