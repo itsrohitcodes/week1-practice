@@ -1,5 +1,6 @@
 # Validate Withdrawal Amount
 
+
 amount = int(input())
 
 # Write your code here
