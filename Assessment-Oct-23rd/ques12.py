@@ -1,5 +1,6 @@
 # Validate Employee Leave Request
 
+
 class InvalidLeaveDaysError(Exception):
     pass
 
