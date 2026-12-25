@@ -1,5 +1,6 @@
 # Apply Custom Exceptions to Student Data
 
+
 class InvalidMarksError(Exception):
     pass
 
