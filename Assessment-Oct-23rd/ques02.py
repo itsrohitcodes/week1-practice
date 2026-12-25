@@ -1,5 +1,6 @@
 # Calculate the Sum of Natural Numbers Using Recursion
 
+
 n = int(input())
 
 def sum_natural(n):
