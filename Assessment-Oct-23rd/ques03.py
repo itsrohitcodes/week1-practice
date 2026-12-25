@@ -1,5 +1,6 @@
 # Student Marks Calculator
 
+
 total_marks = int(input())
 marks = int(input())
 
