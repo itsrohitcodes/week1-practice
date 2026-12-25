@@ -1,5 +1,6 @@
 # Create an Exception for Invalid Score
 
+
 class InvalidScoreError(Exception):
     pass
 
