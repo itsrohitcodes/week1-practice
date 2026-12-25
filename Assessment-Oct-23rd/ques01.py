@@ -1,5 +1,6 @@
 # Calculate the Factorial of a Number Using Recursion
 
+
 n = int(input())
 
 def factorial(n):
