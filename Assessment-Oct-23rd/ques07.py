@@ -1,5 +1,6 @@
 # Validate Product Quantity
 
+
 quantity = int(input())
 
 # Write your code here
