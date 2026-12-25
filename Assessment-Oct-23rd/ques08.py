@@ -1,5 +1,6 @@
 # Process Data Read from a File.
 
+
 # Write your code here
 n = int(input())
 scores = []
