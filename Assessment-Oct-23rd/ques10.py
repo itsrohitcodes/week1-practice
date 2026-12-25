@@ -1,5 +1,6 @@
 # Apply Custom Exceptions to Banking Rules
 
+
 class InvalidAmountError(Exception):
     pass
 
