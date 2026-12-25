@@ -1,5 +1,6 @@
 # Calculate the Area of Different Shapes
 
+
 x = int(input())
 y = int(input())
 
