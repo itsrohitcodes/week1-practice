@@ -2,6 +2,7 @@
 
 
 def earliest_packing_day(ready_days, m, k):
+    
     # Write your code here.
     if m * k > len(ready_days):
         return -1
