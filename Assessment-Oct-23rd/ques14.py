@@ -1,5 +1,6 @@
 # Fix Errors in Skill Processing
 
+
 required_skills = input().split(", ")
 student_skills = input().split(", ")
 
