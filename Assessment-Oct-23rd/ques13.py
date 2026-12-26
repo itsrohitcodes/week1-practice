@@ -1,5 +1,6 @@
 # Fix Errors in Student Profile Processing
 
+
 name = input()
 experience = int(input())
 skills = int(input())
