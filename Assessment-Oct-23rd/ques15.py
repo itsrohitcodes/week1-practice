@@ -1,5 +1,6 @@
 # Process Values Using next()
 
+
 n = int(input())
 quantities = list(map(int, input().split()))
 k = int(input())
