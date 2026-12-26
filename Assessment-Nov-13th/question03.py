@@ -2,6 +2,7 @@
 
 
 def first_unique_id(ids):
+    
     # Write your code here.
     for i in ids:
         if ids.count(i) == 1:
