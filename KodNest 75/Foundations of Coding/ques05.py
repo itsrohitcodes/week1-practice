@@ -1,5 +1,6 @@
 # Determine If Two Strings Are Close
 
+
 def close_strings(word1, word2):
     # Write your code here ...
     if len(word1) != len(word2):
