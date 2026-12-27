@@ -1,5 +1,6 @@
 # Find the Difference of Two Arrays
 
+
 def find_difference(nums1, nums2):
     # Write your code here ...
     first = []
