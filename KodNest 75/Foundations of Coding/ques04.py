@@ -1,5 +1,6 @@
 # Koko Eating Bananas
 
+
 def min_eating_speed(piles, h):
     # Write your code here
     left = 1
