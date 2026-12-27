@@ -1,5 +1,6 @@
 # Unique Number of Occurrences
 
+
 def unique_occurrences(arr):
     # Write your code here ...
     frequency = {}
