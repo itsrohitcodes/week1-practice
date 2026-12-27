@@ -1,5 +1,6 @@
 # Greatest Common Prefix Pattern
 
+
 def gcd_of_strings(str1, str2):
     # Write your code here ...
     for i in range(min(len(str1), len(str2)), 0, -1):
