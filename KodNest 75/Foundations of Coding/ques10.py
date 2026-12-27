@@ -1,5 +1,6 @@
 # Asteroid Collision
 
+
 def asteroid_collision(asteroids):
     # Write your code here ...
     stack = []
