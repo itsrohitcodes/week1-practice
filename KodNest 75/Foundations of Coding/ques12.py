@@ -1,5 +1,6 @@
 # Dota2 Senate
 
+
 def predict_party_victory(senate):
     # Write your code here ...
     radiant = []
