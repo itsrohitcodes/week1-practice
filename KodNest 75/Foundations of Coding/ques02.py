@@ -1,5 +1,6 @@
 # Merge Strings Alternately
 
+
 def merge_alternately(word1, word2):
     # Write your code here ...
     result = ""
