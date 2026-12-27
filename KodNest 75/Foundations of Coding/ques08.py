@@ -1,5 +1,6 @@
 # Removing Stars From a String
 
+
 def remove_stars(s):
     stack = []
 
