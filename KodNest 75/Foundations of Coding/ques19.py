@@ -1,5 +1,6 @@
 # Guess Number Higher or Lower
 
+
 def guess_number(n):
     # Write your code here ...
     pick = 6
