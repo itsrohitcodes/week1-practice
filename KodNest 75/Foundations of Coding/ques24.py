@@ -1,5 +1,6 @@
 # Single Number
 
+
 def single_number(nums):
     # Implement the function here ...
     result = 0
