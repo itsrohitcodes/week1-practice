@@ -1,5 +1,6 @@
 # Successful Pairs of Spells and Potions
 
+
 def successful_pairs(spells, potions, success):
     # Write your code here ...
     result = []
