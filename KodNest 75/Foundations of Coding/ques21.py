@@ -1,5 +1,6 @@
 # Min Cost Climbing Stairs
 
+
 def min_cost_climbing_stairs(cost):
     # Implement the function here ...
     n = len(cost)
