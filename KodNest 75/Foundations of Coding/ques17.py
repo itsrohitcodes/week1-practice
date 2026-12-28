@@ -1,5 +1,6 @@
 # Find Peak Element
 
+
 # Write your code here
 def findPeakElement(nums):
     left = 0
