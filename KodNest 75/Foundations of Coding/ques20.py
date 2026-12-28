@@ -1,5 +1,6 @@
 # House Robber
 
+
 def rob(nums):
     # Implement the function here ...
     a = 0
