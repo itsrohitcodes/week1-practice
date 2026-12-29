@@ -10,7 +10,6 @@ def reverse_words(s):
     return reverse_sentence
 
 
-
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
