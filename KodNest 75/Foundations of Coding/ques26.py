@@ -1,5 +1,6 @@
 # Domino and Tromino Tiling
 
+
 def num_tilings(n):
     # Implement the function here ...
     MOD = 10 ** 9 + 7
