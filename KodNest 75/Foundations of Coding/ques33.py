@@ -16,7 +16,6 @@ def reverse_vowels(s):
     return result
 
 
-
 def jprint(x):
     if isinstance(x, bool):
         print("true" if x else "false")
