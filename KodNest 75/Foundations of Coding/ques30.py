@@ -1,5 +1,6 @@
 # Increasing Triplet Subsequence
 
+
 def increasing_triplet(nums):
     # Write your code here ...
     for i in range(len(nums)):
