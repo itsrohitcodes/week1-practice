@@ -1,5 +1,6 @@
 # Can Place Flowers
 
+
 def can_place_flowers(flowerbed, n):
     # Write your code here ...
     if n == 0:
