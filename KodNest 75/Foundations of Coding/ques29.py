@@ -1,5 +1,6 @@
 # String Compression
 
+
 def compress(chars):
     # Write your code here ...
     result = []
