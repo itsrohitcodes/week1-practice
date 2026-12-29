@@ -1,5 +1,6 @@
 # Equal Row and Column Pairs
 
+
 # Write your code here
 def equal(grid):
     n = len(grid)
